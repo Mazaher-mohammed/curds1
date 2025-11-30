@@ -1,0 +1,115 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #222;
+    color: #EEE;
+    font-family: system-ui;
+}
+
+.crud {
+    width: 80%;
+    margin: auto;
+}
+
+.head {
+    text-align: center;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+
+input {
+    width: 100%;
+    height: 30px;
+    outline: none;
+    border: none;
+    background-color: #111;
+    color: #EEE;
+    margin: 4px 0;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+input:focus {
+    background-color: #000;
+    color: #EEE;
+    transform: scale(1.1);
+}
+
+.price {
+    display: flex;
+    justify-content: space-between;
+}
+
+.price input {
+    width: 20%;
+}
+
+#total {
+    background-color: green;
+    padding: 5px 2px;
+    border-radius: 4px;
+}
+
+#total::before {
+    content: "Total:";
+
+}
+
+button {
+    width: 100%;
+    height: 30px;
+    background-color: green;
+    font-weight: bold;
+    color: #EEE;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+button:hover {
+    background-color: rgb(12, 92, 12);
+    letter-spacing: 2px;
+
+
+}
+
+.btnSearch {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btnSearch button {
+    width: 45%;
+}
+
+table {
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+}
+
+#deleteAll {
+    margin: 20px 0;
+}
+
+table th {
+    text-transform: uppercase;
+    padding: 5px;
+}
+
+
+
+@media(max-width:480px) {
+    h1 {
+        text-align: center;
+
+    }
+    .crud{
+        width: 100%;
+    }
+
+}
